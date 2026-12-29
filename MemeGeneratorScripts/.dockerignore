@@ -1,0 +1,18 @@
+# Keep data, secrets, caches and project-only files out of the image
+.*
+*.swp
+data/*
+!data/media_catalog.json
+**/__pycache__/
+*.pyc
+.DS_Store
+.env
+*.pem
+*.jsonl
+*.log
+test_*.py
+meme_list_*.json
+image_video_extractor1.0.py
+imageidea_suggestor.py
+esrgan_upscale.py
+meme_generator-1.0.py.bak
